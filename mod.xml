@@ -1,0 +1,5 @@
+<Mod
+	name="Roguelite Holy Mountain Progression"
+	description="Permanently unlocks starter perks based on the deepest Holy Mountain you have reached."
+	request_no_api_restrictions="0"
+/>
