@@ -1,0 +1,19 @@
+<Mod
+    name="Roguelite Noita"
+    description="This mod permanently unlocks perks based on the deepest Holy Mountain you ever went to !
+    This aims to smooth the progression of runs while keeping the challenge and beaing to cheaty.
+
+    Here is the progression : 
+    
+    | Zone            | Perks                        |
+    | --------------- | ---------------------------- |
+    | Holy Mountain 1 | All-seeing eye               |
+    | Holy Mountain 2 | Tinker with wands everywhere |
+    | Holy Mountain 3 | Faster Levitation            |
+    | Holy Mountain 4 | Faster Movement              |
+    | Holy Mountain 5 | Invisibility                 |
+    | Holy Mountain 6 | Attract Gold                 |
+    "
+    tags="gameplay"
+    >
+    </Mod>
